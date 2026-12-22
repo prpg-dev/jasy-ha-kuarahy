@@ -1,0 +1,185 @@
+[
+  {
+    "id": "esferas",
+    "nombre": "Esferas navideñas",
+    "descripcion": "En rojo, en dorado o en acrílico, con nombre o con foto. También en caja para regalar.",
+    "destacada": true,
+    "fotos": [
+      {
+        "archivo": "esferas-mono-rojo.webp",
+        "alt": "Esferas de acrílico con nombres y moño rojo",
+        "ancho": 717,
+        "alto": 924
+      },
+      {
+        "archivo": "esferas-caja.webp",
+        "alt": "Caja de regalo con cinco esferas doradas con nombres",
+        "ancho": 758,
+        "alto": 1008
+      },
+      {
+        "archivo": "esferas-mono-verde.webp",
+        "alt": "Esferas de acrílico con nombres y moño verde",
+        "ancho": 763,
+        "alto": 1014
+      }
+    ],
+    "accion": {
+      "texto": "Armá la tuya",
+      "ancla": "#esferas"
+    }
+  },
+  {
+    "id": "pulseras",
+    "nombre": "Pulseras",
+    "descripcion": "De acero inoxidable, disponibles para entrega inmediata.",
+    "fotos": [
+      {
+        "archivo": "pulsera-luna.webp",
+        "alt": "Pulsera dorada con dije de lunas y estrella",
+        "ancho": 585,
+        "alto": 598
+      },
+      {
+        "archivo": "pulsera-corazon.webp",
+        "alt": "Pulsera dorada con dije de corazón calado",
+        "ancho": 585,
+        "alto": 598
+      }
+    ],
+    "accion": {
+      "texto": "Consultar pulseras",
+      "mensaje": "Hola, quiero consultar por las pulseras de acero."
+    }
+  },
+  {
+    "id": "pinzas",
+    "nombre": "Pinzas para pelo",
+    "descripcion": "Con brillos o en formas: estrella, corona, concha, gato.",
+    "fotos": [
+      {
+        "archivo": "pinzas-brillos.webp",
+        "alt": "Dos pinzas de pelo doradas con brillos",
+        "ancho": 622,
+        "alto": 622
+      },
+      {
+        "archivo": "pinzas-formas.webp",
+        "alt": "Seis pinzas doradas: corona, estrella, concha, gato y otras formas",
+        "ancho": 745,
+        "alto": 745
+      }
+    ],
+    "accion": {
+      "texto": "Consultar pinzas",
+      "mensaje": "Hola, quiero consultar por las pinzas para pelo."
+    }
+  },
+  {
+    "id": "danza",
+    "nombre": "Danza paraguaya",
+    "descripcion": "Collar, peinetas y aros para completar el traje.",
+    "fotos": [
+      {
+        "archivo": "danza-conjunto.webp",
+        "alt": "Collar, peinetas y aros en dorado y rojo",
+        "ancho": 679,
+        "alto": 636
+      },
+      {
+        "archivo": "danza-bolsitas.webp",
+        "alt": "Cuatro conjuntos de danza en bolsitas doradas",
+        "ancho": 715,
+        "alto": 732
+      }
+    ],
+    "accion": {
+      "texto": "Consultar danza",
+      "mensaje": "Hola, quiero consultar por los accesorios de danza."
+    }
+  },
+  {
+    "id": "ramos",
+    "nombre": "Ramos",
+    "descripcion": "Flores envueltas, listas para regalar.",
+    "precios": [
+      {
+        "detalle": "Sencillo",
+        "monto": 12000
+      },
+      {
+        "detalle": "Más armado",
+        "monto": 15000
+      }
+    ],
+    "fotos": [
+      {
+        "archivo": "ramo-sencillo.webp",
+        "alt": "Dos ramos pequeños de flores amarillas",
+        "ancho": 612,
+        "alto": 819
+      },
+      {
+        "archivo": "ramo-armado.webp",
+        "alt": "Ramos con flores amarillas y azules",
+        "ancho": 609,
+        "alto": 812
+      }
+    ],
+    "accion": {
+      "texto": "Pedir un ramo",
+      "mensaje": "Hola, quiero pedir un ramo."
+    }
+  },
+  {
+    "id": "pedidos",
+    "nombre": "Pedidos personalizados",
+    "descripcion": "Cajas sorpresa con tus frases, para una propuesta o una fecha especial.",
+    "fotos": [
+      {
+        "archivo": "pedido-caja.webp",
+        "alt": "Caja negra con una tarjeta de girasoles",
+        "ancho": 521,
+        "alto": 574,
+        "posicion": "50% 100%"
+      },
+      {
+        "archivo": "pedido-tarjetas.webp",
+        "alt": "Caja sorpresa con tarjetas unidas por una cinta dorada",
+        "ancho": 529,
+        "alto": 571
+      }
+    ],
+    "accion": {
+      "texto": "Contanos tu idea",
+      "mensaje": "Hola, quiero hacer un pedido personalizado."
+    }
+  },
+  {
+    "id": "tatuajes",
+    "nombre": "Tatuajes temporales",
+    "descripcion": "Con la temática de tu fiesta o una foto. Para cumpleaños, bautismos y casamientos.",
+    "fotos": [
+      {
+        "archivo": "tatuajes-brazo.webp",
+        "alt": "Brazo con varios tatuajes temporales de fiesta",
+        "ancho": 500,
+        "alto": 692
+      }
+    ],
+    "accion": {
+      "texto": "Consultar tatuajes",
+      "mensaje": "Hola, quiero consultar por los tatuajes temporales."
+    }
+  },
+  {
+    "id": "stickers",
+    "nombre": "Stickers",
+    "descripcion": "Personalizados, en papel adhesivo o fotográfico A4.",
+    "fotos": [],
+    "accion": {
+      "texto": "Consultar stickers",
+      "mensaje": "Hola, quiero consultar por los stickers personalizados."
+    }
+  }
+]

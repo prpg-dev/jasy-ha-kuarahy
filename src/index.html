@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="es-PY" data-tema="kuarahy">
+  <head>
+    <meta charset="utf-8" />
+    <title>Jasy ha Kuarahy: accesorios y detalles personalizados en Luque</title>
+    <base href="/" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Esferas con nombre, pulseras, pinzas, ramos, accesorios de danza paraguaya, tatuajes temporales y stickers personalizados. Pedidos por WhatsApp desde Luque, Paraguay."
+    />
+    <meta name="theme-color" content="#ffffff" />
+    <link rel="canonical" href="https://prpg-dev.github.io/jasy-ha-kuarahy/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_PY" />
+    <meta property="og:title" content="Jasy ha Kuarahy" />
+    <meta
+      property="og:description"
+      content="Accesorios, esferas y detalles personalizados desde Luque."
+    />
+    <meta property="og:url" content="https://prpg-dev.github.io/jasy-ha-kuarahy/" />
+    <meta property="og:image" content="https://prpg-dev.github.io/jasy-ha-kuarahy/img/og.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Store",
+        "name": "Jasy ha Kuarahy",
+        "description": "Accesorios, esferas y detalles personalizados desde Luque.",
+        "url": "https://prpg-dev.github.io/jasy-ha-kuarahy/",
+        "image": "https://prpg-dev.github.io/jasy-ha-kuarahy/img/og.png",
+        "telephone": "+595972540901",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Luque",
+          "addressCountry": "PY"
+        },
+        "sameAs": ["https://www.instagram.com/jasyhakuarahy_/"]
+      }
+    </script>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <script>
+      // Aplica el tema antes de pintar, para que el modo oscuro no parpadee en blanco al cargar.
+      (function () {
+        var tema = null;
+        try {
+          tema = localStorage.getItem('tema');
+        } catch (e) {}
+        if (tema !== 'jasy' && tema !== 'kuarahy') {
+          tema = matchMedia('(prefers-color-scheme: dark)').matches ? 'jasy' : 'kuarahy';
+        }
+        document.documentElement.dataset.tema = tema;
+      })();
+    </script>
+  </head>
+  <body>
+    <app-root></app-root>
+  </body>
+</html>

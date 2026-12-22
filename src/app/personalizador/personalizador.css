@@ -1,0 +1,113 @@
+/* Siempre sobre negro: el acrílico y las letras blancas no se verían sobre blanco. */
+section {
+  border-block: 1.5px solid var(--tinta);
+  background: #000;
+  color: #fff;
+}
+
+.columnas {
+  display: grid;
+  align-items: center;
+  gap: 48px 64px;
+  padding-block: 80px;
+}
+
+.vista {
+  position: relative;
+  width: 100%;
+  max-width: 440px;
+  margin-inline: auto;
+}
+
+svg {
+  position: relative;
+  display: block;
+  width: 100%;
+}
+
+text {
+  font-family: var(--letra-esfera);
+}
+
+/* Mismo centro y radio que la esfera del SVG */
+.vista img {
+  position: absolute;
+  top: 21.74%;
+  left: 7.5%;
+  width: 85%;
+  height: 73.91%;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.intro {
+  max-width: 30em;
+  margin: 12px 0 32px;
+  color: #d0d0d0;
+}
+
+.grupo {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  max-width: 440px;
+  margin-bottom: 24px;
+}
+
+.rotulo {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+button {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 48px;
+  padding: 0 18px;
+  border: 1.5px solid #fff;
+  border-radius: 999px;
+  background: #000;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+button[aria-pressed='true'] {
+  background: #fff;
+  color: #000;
+}
+
+.muestra {
+  width: 16px;
+  height: 16px;
+  border: 1px solid #777;
+  border-radius: 50%;
+}
+
+input {
+  display: block;
+  width: 100%;
+  max-width: 440px;
+  height: 56px;
+  margin-bottom: 32px;
+  padding: 0 18px;
+  border: 1.5px solid #fff;
+  border-radius: 0;
+  background: #000;
+  color: #fff;
+  font-size: 20px;
+}
+
+.boton {
+  background: #fff;
+  color: #000;
+}
+
+@media (min-width: 860px) {
+  .columnas {
+    grid-template-columns: 1fr 1fr;
+  }
+}

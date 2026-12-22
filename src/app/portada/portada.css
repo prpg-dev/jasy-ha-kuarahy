@@ -1,0 +1,79 @@
+section {
+  padding-bottom: 88px;
+  overflow: hidden;
+  text-align: center;
+}
+
+.cielo {
+  position: relative;
+}
+
+svg {
+  display: block;
+  width: 100%;
+  height: clamp(330px, 43vw, 550px);
+}
+
+.estrellas,
+.destellos {
+  fill: var(--tinta);
+}
+
+.estrellas {
+  opacity: var(--noche);
+  transition: opacity var(--transicion);
+}
+
+.rayos {
+  stroke: var(--tinta);
+  stroke-linecap: round;
+  opacity: var(--dia);
+  transform: scale(var(--escala-rayos));
+  transition:
+    opacity var(--transicion),
+    transform var(--transicion);
+}
+
+.grabado {
+  fill: none;
+  stroke: #000;
+  stroke-width: 1.6;
+  stroke-linecap: round;
+}
+
+.sombra {
+  transform: translate(var(--sombra), -4px);
+  transition: transform var(--transicion);
+}
+
+.borde {
+  fill: none;
+  stroke: var(--tinta);
+  stroke-width: 4;
+}
+
+button {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: clamp(156px, 21vw, 262px);
+  aspect-ratio: 1;
+  transform: translate(-50%, -50%);
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+}
+
+h1 {
+  font: 400 clamp(38px, 9.4vw, 124px) / 1.05 var(--letra-titulo);
+  letter-spacing: -0.02em;
+}
+
+p {
+  max-width: 36em;
+  margin: 20px auto 32px;
+  font-size: 21px;
+  text-wrap: balance;
+}

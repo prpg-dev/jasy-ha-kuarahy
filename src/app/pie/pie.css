@@ -1,0 +1,32 @@
+footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px 48px;
+  padding-block: 40px 56px;
+}
+
+.logo {
+  display: grid;
+  place-items: center;
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  background: #fff;
+}
+
+img {
+  width: 132px;
+  height: auto;
+}
+
+.datos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 32px;
+}
+
+.datos > * {
+  padding: 10px 0;
+}

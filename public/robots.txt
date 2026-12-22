@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://prpg-dev.github.io/jasy-ha-kuarahy/sitemap.xml

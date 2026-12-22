@@ -1,0 +1,99 @@
+section {
+  padding-bottom: 96px;
+}
+
+h2 {
+  margin-bottom: 32px;
+}
+
+.grilla {
+  display: grid;
+  gap: 48px 24px;
+}
+
+.fotos {
+  display: grid;
+  grid-auto-columns: minmax(0, 1fr);
+  grid-auto-flow: column;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+img {
+  display: block;
+  width: 100%;
+  height: clamp(180px, 25vw, 300px);
+  object-fit: cover;
+}
+
+.destacada img {
+  height: clamp(200px, 36vw, 460px);
+}
+
+h3 {
+  margin-bottom: 4px;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+p,
+ul {
+  color: var(--suave);
+}
+
+ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 20px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+strong {
+  color: var(--tinta);
+  font-weight: 600;
+}
+
+/* Con una sola foto, el texto va al costado */
+.una-foto {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.una-foto .fotos {
+  margin: 0;
+}
+
+.una-foto img {
+  height: clamp(240px, 30vw, 380px);
+}
+
+/* Sin fotos, la categoría ocupa una fila de texto */
+.sin-fotos {
+  padding-block: 28px;
+  border-block: 1.5px solid var(--tinta);
+}
+
+.sin-fotos h3 {
+  font: 400 clamp(26px, 3vw, 36px) / 1.2 var(--letra-titulo);
+}
+
+@media (min-width: 760px) {
+  .grilla {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .destacada,
+  .sin-fotos {
+    grid-column: 1 / -1;
+  }
+
+  .sin-fotos .texto {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr auto;
+    align-items: baseline;
+    gap: 32px;
+  }
+}

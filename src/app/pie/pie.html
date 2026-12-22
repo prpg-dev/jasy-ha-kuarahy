@@ -1,0 +1,22 @@
+<footer class="contenedor">
+  <div class="logo">
+    <img
+      src="img/logo.webp"
+      alt="Logo de Jasy ha Kuarahy"
+      width="273"
+      height="310"
+      loading="lazy"
+    />
+  </div>
+  <div class="datos">
+    <a [href]="whatsapp" target="_blank" rel="noopener">WhatsApp {{ negocio.whatsappVisible }}</a>
+    <a
+      [href]="'https://www.instagram.com/' + negocio.instagram + '/'"
+      target="_blank"
+      rel="noopener"
+      >Instagram &#64;{{ negocio.instagram }}</a
+    >
+    <a [href]="negocio.repositorio" target="_blank" rel="noopener">Código en GitHub</a>
+    <span>{{ negocio.ciudad }}</span>
+  </div>
+</footer>
