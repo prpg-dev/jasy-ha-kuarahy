@@ -1,0 +1,129 @@
+<section id="esferas">
+  <div class="contenedor columnas">
+    <div class="vista">
+      @if (conFoto()) {
+        <img src="img/esfera-foto-ejemplo.webp" alt="" width="336" height="336" />
+      }
+      <svg viewBox="0 0 400 460" role="img" [attr.aria-label]="descripcion()">
+        <defs>
+          <radialGradient id="roja" cx=".35" cy=".3" r=".8">
+            <stop offset="0" stop-color="#ff8a80" />
+            <stop offset=".25" stop-color="#d81420" />
+            <stop offset="1" stop-color="#5a0008" />
+          </radialGradient>
+          <radialGradient id="dorada" cx=".35" cy=".3" r=".8">
+            <stop offset="0" stop-color="#fff3c4" />
+            <stop offset=".3" stop-color="#cf9f3a" />
+            <stop offset="1" stop-color="#5e3d08" />
+          </radialGradient>
+          <radialGradient id="acrilico" cx=".5" cy=".45" r=".55">
+            <stop offset="0" stop-color="#fff" stop-opacity=".06" />
+            <stop offset=".8" stop-color="#fff" stop-opacity=".14" />
+            <stop offset="1" stop-color="#fff" stop-opacity=".5" />
+          </radialGradient>
+        </defs>
+        <path
+          d="M200 84C176 40 188 10 200 10S224 40 200 84"
+          fill="none"
+          stroke="#d9d9d9"
+          stroke-width="3"
+        />
+        <rect x="180" y="78" width="40" height="26" rx="4" fill="#c9a04a" />
+        <circle
+          cx="200"
+          cy="270"
+          r="170"
+          stroke-width="2"
+          [attr.fill]="modelo().relleno"
+          [attr.stroke]="conMono() ? '#fff' : 'none'"
+        />
+        @if (conMono() && !conFoto()) {
+          <g fill="#fff">
+            @for (b of bolitas; track $index) {
+              <circle r="7" [attr.cx]="b.x" [attr.cy]="b.y" [attr.opacity]="b.opacidad" />
+            }
+          </g>
+        }
+        <path
+          d="M56 300C50 262 58 228 76 200"
+          fill="none"
+          stroke="#fff"
+          stroke-width="9"
+          stroke-linecap="round"
+          opacity=".55"
+        />
+        @if (!conFoto()) {
+          <text
+            x="200"
+            text-anchor="middle"
+            [attr.y]="conMono() ? 280 : 300"
+            [attr.fill]="colorNombre()"
+            [attr.font-size]="tamano()"
+          >
+            {{ nombreVisible() }}
+          </text>
+        }
+        @if (conMono()) {
+          <g
+            [attr.fill]="mono().color"
+            stroke="#000"
+            stroke-opacity=".35"
+            stroke-width="2"
+            stroke-linejoin="round"
+          >
+            <path d="M194 108C160 130 128 160 92 172L104 142 74 134C118 126 156 110 194 96Z" />
+            <path d="M206 108C240 130 272 160 308 172L296 142 326 134C282 126 244 110 206 96Z" />
+            <path d="M196 100C160 128 110 122 100 92 92 64 122 44 152 58 174 68 190 84 196 100Z" />
+            <path d="M204 100C240 128 290 122 300 92 308 64 278 44 248 58 226 68 210 84 204 100Z" />
+            <rect x="180" y="82" width="40" height="36" rx="12" />
+          </g>
+        }
+      </svg>
+    </div>
+
+    <div class="opciones">
+      <h2>Armá tu esfera</h2>
+      <p class="intro">
+        Elegí el modelo y escribí el nombre, o mandanos una foto. Te abrimos WhatsApp con el pedido
+        ya escrito.
+      </p>
+
+      <div class="grupo" role="group" aria-label="Modelo">
+        @for (m of modelos; track m.id) {
+          <button type="button" [attr.aria-pressed]="m === modelo()" (click)="modelo.set(m)">
+            {{ m.nombre }}
+          </button>
+        }
+      </div>
+
+      @if (conMono()) {
+        <p class="rotulo" id="rotulo-mono">Moño</p>
+        <div class="grupo" role="group" aria-labelledby="rotulo-mono">
+          @for (m of monos; track m.id) {
+            <button type="button" [attr.aria-pressed]="m === mono()" (click)="mono.set(m)">
+              <span class="muestra" [style.background]="m.color"></span>
+              {{ m.nombre }}
+            </button>
+          }
+        </div>
+      }
+
+      @if (conFoto()) {
+        <p class="intro">La foto es de ejemplo. Mandanos la tuya en el chat de WhatsApp.</p>
+      } @else {
+        <label class="rotulo" for="nombre">Nombre en la esfera</label>
+        <input
+          #campo
+          id="nombre"
+          type="text"
+          maxlength="12"
+          autocomplete="off"
+          [value]="nombre()"
+          (input)="nombre.set(campo.value)"
+        />
+      }
+
+      <a class="boton" [href]="enlace()" target="_blank" rel="noopener">Pedir esta esfera</a>
+    </div>
+  </div>
+</section>

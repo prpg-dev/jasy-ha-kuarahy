@@ -1,0 +1,70 @@
+<section>
+  <div class="cielo">
+    <svg viewBox="0 0 1400 560" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <defs>
+        <clipPath id="disco"><circle r="130" /></clipPath>
+      </defs>
+      <g class="estrellas">
+        @for (e of estrellas; track $index) {
+          <circle [attr.cx]="e.x" [attr.cy]="e.y" [attr.r]="e.r" />
+        }
+      </g>
+      <g class="destellos">
+        @for (posicion of destellos; track posicion) {
+          <path
+            [attr.transform]="posicion"
+            d="M0-34C2-8 8-2 24 0 8 2 2 8 0 34-2 8-8 2-24 0-8-2-2-8 0-34Z"
+          />
+        }
+      </g>
+      <g transform="translate(700 280)">
+        <g class="rayos">
+          @for (r of rayos; track $index) {
+            <line
+              [attr.x1]="r.x1"
+              [attr.y1]="r.y1"
+              [attr.x2]="r.x2"
+              [attr.y2]="r.y2"
+              [attr.stroke-width]="r.grosor"
+            />
+          }
+        </g>
+        <circle r="130" fill="#fff" />
+        <g class="grabado">
+          <circle r="121" stroke-dasharray="90 14 46 10 120 18" />
+          <circle r="114" stroke-dasharray="40 30 86 22 18 26" />
+          <circle r="107" stroke-dasharray="22 48 34 60" />
+        </g>
+        <path
+          d="M0-84L9-22 34-34 22-9 84 0 22 9 34 34 9 22 0 84-9 22-34 34-22 9-84 0-22-9-34-34-9-22Z"
+        />
+        <!-- La sombra que tapa el sol hasta dejar la luna -->
+        <g clip-path="url(#disco)">
+          <g class="sombra">
+            <circle r="118" />
+            <g fill="#fff">
+              <path
+                transform="translate(14 -10)"
+                d="M0-68L6-15 24-24 15-6 56 0 15 6 24 24 6 15 0 68-6 15-24 24-15 6-56 0-15-6-24-24-6-15Z"
+              />
+              <circle cx="-48" cy="-52" r="4" />
+              <circle cx="-68" cy="6" r="3" />
+              <circle cx="-36" cy="56" r="5" />
+              <circle cx="38" cy="66" r="4" />
+              <circle cx="66" cy="-54" r="3" />
+              <circle cx="2" cy="92" r="2.5" />
+              <circle cx="-16" cy="-90" r="2.5" />
+            </g>
+          </g>
+        </g>
+        <circle class="borde" r="130" />
+      </g>
+    </svg>
+    <button type="button" (click)="tema.alternar()" [attr.aria-label]="tema.textoBoton()"></button>
+  </div>
+  <div class="contenedor">
+    <h1>Jasy ha Kuarahy</h1>
+    <p>Luna y sol, en guaraní. Accesorios, esferas y detalles personalizados desde Luque.</p>
+    <a class="boton" [href]="whatsapp" target="_blank" rel="noopener">Escribinos por WhatsApp</a>
+  </div>
+</section>

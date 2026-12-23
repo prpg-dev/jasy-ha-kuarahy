@@ -1,0 +1,48 @@
+<section id="catalogo" class="contenedor">
+  <h2>Lo que hacemos</h2>
+  <div class="grilla">
+    @for (c of categorias; track c.id) {
+      <article
+        [class.destacada]="c.destacada"
+        [class.una-foto]="c.fotos.length === 1"
+        [class.sin-fotos]="c.fotos.length === 0"
+      >
+        @if (c.fotos.length) {
+          <div class="fotos">
+            @for (foto of c.fotos; track foto.archivo) {
+              <img
+                [src]="'img/' + foto.archivo"
+                [alt]="foto.alt"
+                [width]="foto.ancho"
+                [height]="foto.alto"
+                [style.object-position]="foto.posicion"
+                loading="lazy"
+                decoding="async"
+              />
+            }
+          </div>
+        }
+        <div class="texto">
+          <h3>{{ c.nombre }}</h3>
+          <p>{{ c.descripcion }}</p>
+          @if (c.precios?.length) {
+            <ul>
+              @for (precio of c.precios; track precio.detalle) {
+                <li>
+                  {{ precio.detalle }}: <strong>{{ precio.monto | guaranies }}</strong>
+                </li>
+              }
+            </ul>
+          }
+          <a
+            class="enlace"
+            [href]="c.enlace"
+            [attr.target]="c.externo ? '_blank' : null"
+            [attr.rel]="c.externo ? 'noopener' : null"
+            >{{ c.accion.texto }}</a
+          >
+        </div>
+      </article>
+    }
+  </div>
+</section>
