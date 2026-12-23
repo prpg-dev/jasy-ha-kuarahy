@@ -1,0 +1,10 @@
+<div class="cielo" aria-hidden="true">
+  @for (d of destellos(); track d.id) {
+    <svg viewBox="-34 -34 68 68" [style]="d.estilo" (animationend)="quitar(d.id)">
+      <path d="M0-34C2-8 8-2 24 0 8 2 2 8 0 34-2 8-8 2-24 0-8-2-2-8 0-34Z" />
+    </svg>
+  }
+</div>
+<button type="button" aria-label="Volver arriba" [class.visible]="visible()" (click)="subir()">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V4M5 11l7-7 7 7" /></svg>
+</button>

@@ -78,6 +78,11 @@ input {
   outline-offset: 4px;
 }
 
+/* Las secciones reciben el foco al navegar, pero no son controles */
+[tabindex='-1']:focus {
+  outline: none;
+}
+
 .contenedor {
   max-width: 1200px;
   margin-inline: auto;
