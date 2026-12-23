@@ -34,13 +34,13 @@
               }
             </ul>
           }
-          <a
-            class="enlace"
-            [href]="c.enlace"
-            [attr.target]="c.externo ? '_blank' : null"
-            [attr.rel]="c.externo ? 'noopener' : null"
-            >{{ c.accion.texto }}</a
-          >
+          @if (c.accion.ancla; as ancla) {
+            <a class="enlace" [appIrA]="ancla">{{ c.accion.texto }}</a>
+          } @else {
+            <a class="enlace" [href]="c.enlace" target="_blank" rel="noopener">{{
+              c.accion.texto
+            }}</a>
+          }
         </div>
       </article>
     }

@@ -30,3 +30,10 @@ img {
 .datos > * {
   padding: 10px 0;
 }
+
+/* Lugar para el botón de volver arriba */
+@media (max-width: 760px) {
+  footer {
+    padding-bottom: 96px;
+  }
+}

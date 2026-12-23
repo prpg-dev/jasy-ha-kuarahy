@@ -19,7 +19,7 @@ export interface Accion {
   texto: string;
   /** Mensaje que se abre escrito en WhatsApp */
   mensaje?: string;
-  /** Sección de la página a la que lleva, en lugar de WhatsApp */
+  /** Id de la sección de la página a la que lleva, en lugar de WhatsApp */
   ancla?: string;
 }
 

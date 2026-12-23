@@ -1,0 +1,81 @@
+button {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 2;
+  display: grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  padding: 0;
+  border: 1.5px solid var(--tinta);
+  border-radius: 50%;
+  background: var(--papel);
+  color: var(--tinta);
+  cursor: pointer;
+  opacity: 0;
+  visibility: hidden;
+  transition:
+    opacity 0.25s,
+    visibility 0.25s,
+    background-color var(--transicion),
+    color var(--transicion);
+}
+
+button.visible {
+  opacity: 1;
+  visibility: visible;
+}
+
+button svg {
+  width: 24px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/*
+ * Estrellas blancas en modo diferencia: se ven negras sobre blanco y blancas sobre negro.
+ * Así siguen al tema y también se ven al pasar por la sección negra del modo claro.
+ */
+.cielo {
+  position: fixed;
+  inset: 0;
+  z-index: 1;
+  overflow: hidden;
+  pointer-events: none;
+  mix-blend-mode: difference;
+}
+
+.cielo svg {
+  position: absolute;
+  right: calc(46px - var(--tamano) / 2);
+  bottom: calc(46px - var(--tamano) / 2);
+  width: var(--tamano);
+  height: var(--tamano);
+  fill: #fff;
+  opacity: 0;
+  animation: subir var(--duracion) var(--espera) cubic-bezier(0.2, 0.6, 0.4, 1);
+}
+
+@keyframes subir {
+  0% {
+    opacity: 0;
+    transform: scale(0.2);
+  }
+
+  20% {
+    opacity: 1;
+  }
+
+  70% {
+    opacity: 1;
+  }
+
+  100% {
+    opacity: 0;
+    transform: translate(var(--x), var(--y)) rotate(var(--giro)) scale(0.6);
+  }
+}

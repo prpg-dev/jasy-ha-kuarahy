@@ -26,7 +26,7 @@
     ],
     "accion": {
       "texto": "Armá la tuya",
-      "ancla": "#esferas"
+      "ancla": "esferas"
     }
   },
   {
